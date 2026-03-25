@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberVerse - Cybersecurity Awareness Game</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="city-skyline"></div>
+            <div class="welcome-content">
+                <h1 class="neon-text">⚡ CYBERVERSE ⚡</h1>
+                <p class="tagline terminal-cursor">NEURAL LINK ESTABLISHED</p>
+                <p style="margin: 20px 0; opacity: 0.6; font-size: 0.9rem;">
+                    YEAR 2089 // NEO-CITY SECTOR 7<br>
+                    THREAT LEVEL: CRITICAL
+                </p>
+                <button id="start-btn" class="btn-primary">JACK IN</button>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <!-- Header -->
+            <header class="game-header circuit-pattern">
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">⚡ LEVEL</span>
+                        <span id="level" class="stat-value">1</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">💎 CREDITS</span>
+                        <span id="score" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">🛡️ SECURITY</span>
+                        <span id="health" class="stat-value">100%</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Scenario Display -->
+            <main class="game-main">
+                <div class="scenario-container">
+                    <div class="scenario-header">
+                        <span id="scenario-type" class="scenario-badge"></span>
+                        <span id="scenario-number" class="scenario-count"></span>
+                    </div>
+                    
+                    <div id="scenario-content" class="scenario-content">
+                        <p id="scenario-text"></p>
+                        <div id="scenario-visual" class="scenario-visual"></div>
+                    </div>
+
+                    <div id="choices-container" class="choices-container"></div>
+                    
+                    <div id="timer-container" class="timer-container hidden">
+                        <div class="timer-bar">
+                            <div id="timer-fill" class="timer-fill"></div>
+                        </div>
+                        <span id="timer-text" class="timer-text"></span>
+                    </div>
+                </div>
+
+                <!-- Feedback Modal -->
+                <div id="feedback-modal" class="modal hidden">
+                    <div class="modal-content">
+                        <div id="feedback-icon" class="feedback-icon"></div>
+                        <h2 id="feedback-title"></h2>
+                        <p id="feedback-text"></p>
+                        <div id="feedback-explanation" class="feedback-explanation"></div>
+                        <div class="feedback-stats">
+                            <span id="points-earned" class="points-earned"></span>
+                        </div>
+                        <button id="continue-btn" class="btn-primary">Continue</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-content holographic">
+                <h1 class="neon-text">// MISSION COMPLETE //</h1>
+                <p style="opacity: 0.7; margin-bottom: 30px;">NEURAL LINK TERMINATED</p>
+                <div class="final-stats">
+                    <div class="final-stat">
+                        <span class="final-label">CREDITS EARNED</span>
+                        <span id="final-score" class="final-value"></span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="final-label">SECURITY GRADE</span>
+                        <span id="final-health" class="final-value"></span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="final-label">RANK ACHIEVED</span>
+                        <span id="final-level" class="final-value"></span>
+                    </div>
+                </div>
+                <div id="achievements" class="achievements"></div>
+                <button id="restart-btn" class="btn-primary">RECONNECT</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/scenarios.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
